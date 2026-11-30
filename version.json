@@ -1,5 +1,9 @@
 {
   "version": "1.0.8",
-  "jarUrl": "https://github.com/suraj-kankal/shoppos-updates/releases/download/v1.0.8/BillSetu-1.0.8.jar",
-  "notes": "BillSetu v1.0.8"
+  "minVersion": "1.0.8",
+  "jarUrl": "https://github.com/suraj-kankal/offline-billing-system/releases/download/v1.0.8/BillSetu-1.0.8.jar",
+  "notes": "Stable release",
+  "betaVersion": "1.0.9",
+  "betaJarUrl": "https://github.com/suraj-kankal/offline-billing-system/releases/download/v1.0.9/BillSetu-1.0.9.jar",
+  "betaNotes": "v1.0.9 (Safe ZIP/Drive backup & auto-backup on exit)"
 }
