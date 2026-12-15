@@ -9,10 +9,11 @@ $jarPath    = Join-Path $installDir "BillSetu.jar"
 $iconPath   = Join-Path $installDir "billsetu.ico"
 
 $verInfo = Invoke-RestMethod -Uri "https://raw.githubusercontent.com/suraj-kankal/shoppos-updates/main/version.json" -UseBasicParsing
+$tag     = "v$($verInfo.version)"
 $jarUrl  = $verInfo.jarUrl
-$libsUrl = "https://github.com/suraj-kankal/shoppos-updates/releases/latest/download/libs.zip"
+$libsUrl = "https://github.com/suraj-kankal/shoppos-updates/releases/download/$tag/libs.zip"
 $iconUrl = "https://raw.githubusercontent.com/suraj-kankal/shoppos-updates/main/billsetu.ico"
-$waUrl   = "https://github.com/suraj-kankal/shoppos-updates/releases/latest/download/wa-bridge.zip"
+$waUrl   = "https://github.com/suraj-kankal/shoppos-updates/releases/download/$tag/wa-bridge.zip"
 
 Write-Host "Installing $appName..." -ForegroundColor Cyan
 
